@@ -5,10 +5,15 @@
     text-align: center;
     padding: 0;
     margin: 0;
+    color: #fefefe;
 }
 ul{
     list-style: none;
 }
-body{
-    background-color: $primary-color;
+body {
+    min-height: 100vh;
+    background-image: url("/assets/images/background-image.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }

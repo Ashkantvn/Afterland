@@ -3,6 +3,7 @@
   text-align: center;
   padding: 0;
   margin: 0;
+  color: #fefefe;
 }
 
 ul {
@@ -10,5 +11,9 @@ ul {
 }
 
 body {
-  background-color: #D9A76A;
+  min-height: 100vh;
+  background-image: url("/assets/images/background-image.jpeg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }/*# sourceMappingURL=style.css.map */
