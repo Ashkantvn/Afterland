@@ -1,0 +1,14 @@
+@use "variables" as *;
+
+*{
+    font-family: $font-primary;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+ul{
+    list-style: none;
+}
+body{
+    background-color: $primary-color;
+}
