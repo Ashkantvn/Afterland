@@ -1,0 +1,7 @@
+{
+    "gameConfig": {
+        "GameName": "Afterland",
+        "initialCredit": 100,
+        "totalRounds": 10
+    }
+}
