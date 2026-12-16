@@ -1,0 +1,11 @@
+@use "variables" as *;
+
+
+h1{
+    font-size:80px;
+}
+ul{
+    display:flex;
+    justify-content:space-around;
+    margin-block:1em;
+}
