@@ -32,7 +32,7 @@ a:hover {
   }
 }
 .text-reveal {
-  animation: revealTopToBottom 2s ease forwards;
+  animation: revealTopToBottom 600ms ease forwards;
 }
 
 .glass {
@@ -47,6 +47,7 @@ a:hover {
 
 body {
   height: 100vh;
+  max-height: 100vh;
   background-image: url("/assets/images/background-image.jpeg");
   background-repeat: no-repeat;
   background-position: center;
