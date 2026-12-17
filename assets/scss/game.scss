@@ -1,4 +1,10 @@
 @use "variables" as *;
+
+h1{
+    width: 100%;
+    text-align: center;
+}
+
 .image-hotspots {
     position: fixed;
     inset: 0;
@@ -9,14 +15,16 @@
 
 .image-hotspots polygon {
     fill: transparent;
-    stroke: transparent;
     pointer-events: all;
     cursor: pointer;
+    stroke: $cream-white;
     transition: 300ms;
+    filter: drop-shadow(0 0 5px rgba(214, 179, 106, 0.7))
+        drop-shadow(0 0 14px rgba(214, 179, 106, 0.4));
 }
 
 .image-hotspots polygon:hover {
-    fill: #F5EBDD;
+    fill: $cream-white;
     filter: drop-shadow(0 0 5px rgba(214, 179, 106, 0.7))
         drop-shadow(0 0 14px rgba(214, 179, 106, 0.4));
 }
@@ -61,9 +69,122 @@
     background: linear-gradient(
         90deg,
         #80613A,
-        #D6B36A 65%,
+        $light-orange 65%,
         #F0D99E
     );
     border-radius: 2px;
     transition: width 400ms ease;
+}
+
+
+.tooltip {
+    opacity: 0;
+    pointer-events: none;
+
+    fill: #F1E4C9;
+    font-size: 18px;
+    font-weight: bold;
+
+    text-anchor: middle;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+
+    transition: opacity 0.25s ease;
+}
+
+.hotspot:hover .tooltip {
+    opacity: 1;
+}
+
+
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: $dark-orange;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal {
+    position: relative;
+
+    width: 450px;
+    padding: 35px;
+
+    background: #211c16;
+    border: 1px solid $light-orange;
+    border-radius: 6px;
+
+    color: $cream-white;
+
+    box-shadow: 0 10px 40px #0009;
+
+    transform: translateY(20px);
+    transition: 0.3s ease;
+}
+
+.modal-overlay.active .modal {
+    transform: translateY(0);
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    color: $light-orange;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.modal-title {
+    color: $light-orange;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.modal-content {
+    margin: 30px 0;
+    line-height: 1.8;
+    text-align:center;
+}
+
+.modal-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-options button {
+    padding: 12px;
+
+    background: $dark-orange;
+    border: 1px solid #806b48;
+
+    color: #F1E4C9;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.modal-options button:hover {
+    background: #80613A;
+    border-color: $light-orange;
 }
