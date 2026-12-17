@@ -1,104 +1,172 @@
-{
-  "laws": [
-    {
-      "id": 1,
-      "text": "آیا ذخیره کردن اجباری بخشی از محصولات کشاورزی برای روزهای بحرانی رو تصویب می‌کنی یا اجازه می‌دی مردم درباره سهم خودشون تصمیم بگیرن؟",
-      "options": [
-        "ذخیره اجباری ۳۰ درصد از محصولات برای روزهای بحرانی",
-        "ذخیره داوطلبانه محصولات توسط مردم",
-        "تقسیم تمام محصولات بین ساکنان",
-        "اختصاص تمام محصولات به انبار عمومی و تقسیم در مواقع نیاز"
-      ]
-    },
-    {
-      "id": 2,
-      "text": "آیا ساخت خانه در مناطق ساحلی رو ممنوع می‌کنی یا انتخاب محل زندگی رو به عهده خود مردم می‌ذاری؟",
-      "options": [
-        "ممنوعیت کامل ساخت خانه در مناطق ساحلی",
-        "آزادی کامل در انتخاب محل ساخت خانه",
-        "اجازه ساخت خانه در ساحل با رعایت استانداردهای ایمنی",
-        "تعیین مناطق مشخص برای ساخت‌وساز توسط مسئولان جزیره"
-      ]
-    },
-    {
-      "id": 3,
-      "text": "آیا کارها رو بر اساس تخصص افراد تقسیم می‌کنی یا همه رو موظف به مشارکت برابر می‌کنی؟",
-      "options": [
-        "تقسیم کار بر اساس تخصص و توانایی افراد",
-        "مشارکت اجباری و برابر تمام افراد",
-        "انجام کارها به‌صورت داوطلبانه",
-        "ترکیبی از تخصص افراد و مشارکت عمومی"
-      ]
-    },
-    {
-      "id": 4,
-      "text": "آیا استخراج معدن رو با محدودیت قانونی مجاز می‌کنی یا برای حفظ محیط‌زیست استخراج رو ممنوع می‌کنی؟",
-      "options": [
-        "ممنوعیت کامل استخراج معدن",
-        "استخراج آزادانه و بدون محدودیت",
-        "استخراج محدود تحت نظارت مسئولان",
-        "اجازه استخراج فقط در صورت تضمین جبران خسارت‌های زیست‌محیطی"
-      ]
-    },
-    {
-      "id": 5,
-      "text": "آیا بودجه رو به ساخت مدرسه اختصاص می‌دی یا به خواسته مردم برای ساخت مرکز تفریحی پاسخ می‌دی؟",
-      "options": [
-        "اختصاص تمام بودجه به ساخت مدرسه",
-        "اختصاص تمام بودجه به ساخت مرکز تفریحی",
-        "تقسیم بودجه بین مدرسه و مرکز تفریحی",
-        "برگزاری رأی‌گیری عمومی برای انتخاب پروژه"
-      ]
-    },
-    {
-      "id": 6,
-      "text": "آیا بخشی از منابع جامعه رو برای کمک به تازه‌واردان اختصاص می‌دی یا اولویت رو به ساکنان فعلی می‌دی؟",
-      "options": [
-        "اختصاص بخشی از منابع عمومی برای کمک به تازه‌واردان",
-        "ممنوعیت استفاده از منابع عمومی برای تازه‌واردان",
-        "کمک به تازه‌واردان فقط از طریق داوطلبان",
-        "پذیرش تازه‌واردان به شرط مشارکت آن‌ها در تأمین منابع جزیره"
-      ]
-    },
-    {
-      "id": 7,
-      "text": "آیا برای دزدی، بدون توجه به دلیل اون، مجازات یکسانی تعیین می‌کنی یا شرایط افراد رو هم در نظر می‌گیری؟",
-      "options": [
-        "تعیین مجازات یکسان برای تمام موارد دزدی",
-        "در نظر گرفتن شرایط و انگیزه فرد در تعیین مجازات",
-        "الزام فرد به جبران خسارت به‌جای مجازات",
-        "سپردن تصمیم‌گیری درباره مجازات به رأی مردم"
-      ]
-    },
-    {
-      "id": 8,
-      "text": "آیا ساخت مرکز درمانی رو در اولویت قرار می‌دی یا به درخواست مردم برای توسعه حمل‌ونقل پاسخ می‌دی؟",
-      "options": [
-        "اختصاص تمام بودجه به ساخت مرکز درمانی",
-        "اختصاص تمام بودجه به توسعه حمل‌ونقل",
-        "تقسیم بودجه بین دو پروژه",
-        "به‌تعویق انداختن هر دو پروژه تا تأمین بودجه بیشتر"
-      ]
-    },
-    {
-      "id": 9,
-      "text": "آیا شنا در این ساحل رو ممنوع می‌کنی یا مسئولیت خطر رو به خود افراد واگذار می‌کنی؟",
-      "options": [
-        "ممنوعیت کامل شنا در ساحل خطرناک",
-        "آزادی شنا با پذیرش مسئولیت خطر توسط افراد",
-        "اجازه شنا فقط در حضور نیروهای نجات",
-        "محدودیت شنا در ساعات و شرایط آب‌وهوایی مشخص"
-      ]
-    },
-    {
-      "id": 10,
-      "text": "آیا اعزام گروه نجات رو اجباری می‌کنی یا اجازه می‌دی امدادگران درباره پذیرش این خطر تصمیم بگیرن؟",
-      "options": [
-        "اجباری کردن اعزام گروه نجات در تمام شرایط",
-        "سپردن تصمیم نهایی به اعضای گروه نجات",
-        "اعزام گروه نجات فقط در صورت وجود حداقل شرایط ایمنی",
-        "فراخوان داوطلبان برای تشکیل گروه نجات"
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "text-fa": "آیا ذخیره کردن اجباری بخشی از محصولات کشاورزی برای روزهای بحرانی رو تصویب می‌کنی یا اجازه می‌دی مردم درباره سهم خودشون تصمیم بگیرن؟",
+    "text": "Would you approve mandatory storage of a portion of agricultural products for emergencies, or allow people to decide what to do with their own share?",
+    "options-fa": [
+      "ذخیره اجباری ۳۰ درصد از محصولات برای روزهای بحرانی",
+      "ذخیره داوطلبانه محصولات توسط مردم",
+      "تقسیم تمام محصولات بین ساکنان",
+      "اختصاص تمام محصولات به انبار عمومی و تقسیم در مواقع نیاز"
+    ],
+    "options": [
+      "Mandatory storage of 30% of agricultural products for emergencies",
+      "Voluntary storage of agricultural products by residents",
+      "Distribution of all agricultural products among residents",
+      "Allocation of all agricultural products to a public storage facility for distribution when needed"
+    ]
+  },
+  {
+    "id": 2,
+    "text-fa": "آیا ساخت خانه در مناطق ساحلی رو ممنوع می‌کنی یا انتخاب محل زندگی رو به عهده خود مردم می‌ذاری؟",
+    "text": "Would you ban house construction in coastal areas or let people choose where they want to live?",
+    "options-fa": [
+      "ممنوعیت کامل ساخت خانه در مناطق ساحلی",
+      "آزادی کامل در انتخاب محل ساخت خانه",
+      "اجازه ساخت خانه در ساحل با رعایت استانداردهای ایمنی",
+      "تعیین مناطق مشخص برای ساخت‌وساز توسط مسئولان جزیره"
+    ],
+    "options": [
+      "Complete ban on house construction in coastal areas",
+      "Full freedom to choose where to build a house",
+      "Permission to build houses along the coast while complying with safety standards",
+      "Designation of specific construction zones by island authorities"
+    ]
+  },
+  {
+    "id": 3,
+    "text-fa": "آیا کارها رو بر اساس تخصص افراد تقسیم می‌کنی یا همه رو موظف به مشارکت برابر می‌کنی؟",
+    "text": "Would you assign tasks based on people's expertise or require everyone to contribute equally?",
+    "options-fa": [
+      "تقسیم کار بر اساس تخصص و توانایی افراد",
+      "مشارکت اجباری و برابر تمام افراد",
+      "انجام کارها به‌صورت داوطلبانه",
+      "ترکیبی از تخصص افراد و مشارکت عمومی"
+    ],
+    "options": [
+      "Assigning tasks based on individuals' expertise and abilities",
+      "Mandatory and equal participation by everyone",
+      "Voluntary participation in tasks",
+      "A combination of individual expertise and general public participation"
+    ]
+  },
+  {
+    "id": 4,
+    "text-fa": "آیا استخراج معدن رو با محدودیت قانونی مجاز می‌کنی یا برای حفظ محیط‌زیست استخراج رو ممنوع می‌کنی؟",
+    "text": "Would you allow mining under legal restrictions or ban it to protect the environment?",
+    "options-fa": [
+      "ممنوعیت کامل استخراج معدن",
+      "استخراج آزادانه و بدون محدودیت",
+      "استخراج محدود تحت نظارت مسئولان",
+      "اجازه استخراج فقط در صورت تضمین جبران خسارت‌های زیست‌محیطی"
+    ],
+    "options": [
+      "Complete ban on mining",
+      "Unrestricted mining",
+      "Limited mining under the supervision of authorities",
+      "Permission to mine only if environmental damage is guaranteed to be compensated for"
+    ]
+  },
+  {
+    "id": 5,
+    "text-fa": "آیا بودجه رو به ساخت مدرسه اختصاص می‌دی یا به خواسته مردم برای ساخت مرکز تفریحی پاسخ می‌دی؟",
+    "text": "Would you allocate the budget to building a school or respond to residents' demand for a recreational center?",
+    "options-fa": [
+      "اختصاص تمام بودجه به ساخت مدرسه",
+      "اختصاص تمام بودجه به ساخت مرکز تفریحی",
+      "تقسیم بودجه بین مدرسه و مرکز تفریحی",
+      "برگزاری رأی‌گیری عمومی برای انتخاب پروژه"
+    ],
+    "options": [
+      "Allocating the entire budget to building a school",
+      "Allocating the entire budget to building a recreational center",
+      "Dividing the budget between the school and the recreational center",
+      "Holding a public vote to choose the project"
+    ]
+  },
+  {
+    "id": 6,
+    "text-fa": "آیا بخشی از منابع جامعه رو برای کمک به تازه‌واردان اختصاص می‌دی یا اولویت رو به ساکنان فعلی می‌دی؟",
+    "text": "Would you allocate part of the community's resources to help newcomers or prioritize the existing residents?",
+    "options-fa": [
+      "اختصاص بخشی از منابع عمومی برای کمک به تازه‌واردان",
+      "ممنوعیت استفاده از منابع عمومی برای تازه‌واردان",
+      "کمک به تازه‌واردان فقط از طریق داوطلبان",
+      "پذیرش تازه‌واردان به شرط مشارکت آن‌ها در تأمین منابع جزیره"
+    ],
+    "options": [
+      "Allocating part of public resources to help newcomers",
+      "Prohibiting newcomers from using public resources",
+      "Helping newcomers only through volunteers",
+      "Accepting newcomers on the condition that they contribute to providing the island's resources"
+    ]
+  },
+  {
+    "id": 7,
+    "text-fa": "آیا برای دزدی، بدون توجه به دلیل اون، مجازات یکسانی تعیین می‌کنی یا شرایط افراد رو هم در نظر می‌گیری؟",
+    "text": "Would you impose the same punishment for all cases of theft regardless of the reason, or would you also consider each person's circumstances?",
+    "options-fa": [
+      "تعیین مجازات یکسان برای تمام موارد دزدی",
+      "در نظر گرفتن شرایط و انگیزه فرد در تعیین مجازات",
+      "الزام فرد به جبران خسارت به‌جای مجازات",
+      "سپردن تصمیم‌گیری درباره مجازات به رأی مردم"
+    ],
+    "options": [
+      "Applying the same punishment to all cases of theft",
+      "Considering the individual's circumstances and motives when determining punishment",
+      "Requiring the individual to compensate for the damage instead of imposing punishment",
+      "Leaving decisions about punishment to a public vote"
+    ]
+  },
+  {
+    "id": 8,
+    "text-fa": "آیا ساخت مرکز درمانی رو در اولویت قرار می‌دی یا به درخواست مردم برای توسعه حمل‌ونقل پاسخ می‌دی؟",
+    "text": "Would you prioritize building a medical center or respond to residents' demands for transportation development?",
+    "options-fa": [
+      "اختصاص تمام بودجه به ساخت مرکز درمانی",
+      "اختصاص تمام بودجه به توسعه حمل‌ونقل",
+      "تقسیم بودجه بین دو پروژه",
+      "به‌تعویق انداختن هر دو پروژه تا تأمین بودجه بیشتر"
+    ],
+    "options": [
+      "Allocating the entire budget to building a medical center",
+      "Allocating the entire budget to transportation development",
+      "Dividing the budget between the two projects",
+      "Postponing both projects until additional funding becomes available"
+    ]
+  },
+  {
+    "id": 9,
+    "text-fa": "آیا شنا در این ساحل رو ممنوع می‌کنی یا مسئولیت خطر رو به خود افراد واگذار می‌کنی؟",
+    "text": "Would you ban swimming at this beach or leave individuals responsible for accepting the risks themselves?",
+    "options-fa": [
+      "ممنوعیت کامل شنا در ساحل خطرناک",
+      "آزادی شنا با پذیرش مسئولیت خطر توسط افراد",
+      "اجازه شنا فقط در حضور نیروهای نجات",
+      "محدودیت شنا در ساعات و شرایط آب‌وهوایی مشخص"
+    ],
+    "options": [
+      "Complete ban on swimming at the dangerous beach",
+      "Allowing swimming while individuals accept responsibility for the risks",
+      "Allowing swimming only when lifeguards are present",
+      "Restricting swimming to specific hours and weather conditions"
+    ]
+  },
+  {
+    "id": 10,
+    "text-fa": "آیا اعزام گروه نجات رو اجباری می‌کنی یا اجازه می‌دی امدادگران درباره پذیرش این خطر تصمیم بگیرن؟",
+    "text": "Would you make deploying a rescue team mandatory or allow rescuers to decide whether they are willing to take the risk?",
+    "options-fa": [
+      "اجباری کردن اعزام گروه نجات در تمام شرایط",
+      "سپردن تصمیم نهایی به اعضای گروه نجات",
+      "اعزام گروه نجات فقط در صورت وجود حداقل شرایط ایمنی",
+      "فراخوان داوطلبان برای تشکیل گروه نجات"
+    ],
+    "options": [
+      "Making rescue team deployment mandatory under all circumstances",
+      "Leaving the final decision to the members of the rescue team",
+      "Deploying a rescue team only when minimum safety conditions are met",
+      "Calling for volunteers to form a rescue team"
+    ]
+  }
+]

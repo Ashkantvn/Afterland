@@ -1,92 +1,104 @@
 {
-  "statistics": [
-    {
-        "department":[
-            {
-                "law_id": 1,
-                "text": "محصولات کشاورزی جزیره در حال حاضر نیاز غذایی مردم را تأمین می‌کنند. با این حال، به دلیل نامشخص بودن وضعیت آب‌وهوا در ماه‌های آینده، میزان محصول موردنیاز برای عبور از فصل سرما قابل پیش‌بینی نیست."
-            },
-            {
-                "law_id": 2,
-                "text": "بخش زیادی از زمین‌های مناسب ساخت‌وساز در نزدیکی ساحل قرار دارند. این مناطق دسترسی مناسبی به دریا و منابع غذایی دارند، اما در فصل طوفان با خطر بالا آمدن آب و آسیب به ساختمان‌ها مواجه‌اند."
-            },
-            {
-                "law_id": 3,
-                "text": "ساکنان جزیره از نظر مهارت، تجربه و توانایی جسمی شرایط متفاوتی دارند. برخی در کارهای فنی و ساختمانی تخصص دارند و برخی تجربه کمتری دارند."
-            },
-            {
-                "law_id": 4,
-                "text": "در بخش مرکزی جزیره معدنی کشف شده که می‌تواند در ساخت ابزار، ساختمان و تجهیزات موردنیاز استفاده شود. منطقه اطراف معدن دارای پوشش گیاهی طبیعی و زیستگاه چند گونه جانوری است. استخراج این معدن می‌تواند دسترسی به مواد اولیه را افزایش دهد."
-            },
-            {
-                "law_id": 5,
-                "text": "منابع مالی و مصالح ساختمانی جزیره محدود است و در حال حاضر امکان اجرای تنها یک پروژه بزرگ وجود دارد. مدرسه می‌تواند زمینه آموزش نسل آینده را فراهم کند و مرکز تفریحی فضایی برای استراحت و تعامل بیشتر ساکنان ایجاد می‌کند."
-            },
-            {
-                "law_id": 6,
-                "text": "اخیراً گروهی از افراد به جزیره رسیده‌اند که برای ادامه زندگی به غذا و سرپناه نیاز دارند. این افراد مهارت‌های مختلفی دارند و می‌توانند در فعالیت‌های جزیره مشارکت کنند. با این حال، منابع غذایی و امکانات فعلی برای جمعیت موجود نیز محدود است."
-            },
-            {
-                "law_id": 7,
-                "text": "انبار عمومی غذا برای تأمین نیازهای ضروری ساکنان ایجاد شده و دسترسی به آن تحت نظارت است. اخیراً یکی از ساکنان بدون اجازه مقداری غذا از انبار برداشته است. بررسی‌ها نشان داده که خانواده این فرد با کمبود مواد غذایی مواجه بوده‌اند."
-            },
-            {
-                "law_id": 8,
-                "text": "جمعیت جزیره در حال افزایش است، اما هنوز مرکز درمانی مجهزی در آن وجود ندارد. از طرف دیگر، مسیرهای ارتباطی میان مناطق مختلف جزیره وضعیت مناسبی ندارند و انتقال افراد و کالاها با دشواری انجام می‌شود. هر دو موضوع از نیازهای اصلی ساکنان محسوب می‌شوند."
-            },
-            {
-                "law_id": 9,
-                "text": "یکی از سواحل جزیره به دلیل آب زلال و موقعیت جغرافیایی مناسب، به محل محبوب شنا و تفریح تبدیل شده است. بررسی‌های انجام‌شده نشان می‌دهد جریان‌های زیرآبی در این منطقه گاهی تغییر می‌کنند و می‌توانند برای شناگران خطرناک باشند. با وجود هشدارهای موجود، این ساحل همچنان مورد استفاده مردم قرار می‌گیرد."
-            },
-            {
-                "law_id": 10,
-                "text": "گروهی از ساکنان در منطقه‌ای دورافتاده از جزیره گرفتار شده‌اند و امکان بازگشت مستقل ندارند. مسیر دسترسی به این منطقه دشوار است و عملیات نجات به تجهیزات و نیروی انسانی نیاز دارد. گروه امداد اعلام کرده که شرایط این عملیات با خطراتی برای امدادگران همراه است."
-            }
-        ]
-    },
-    {
-        "public_opinions": [
-            {
+    "department": [
+        {
             "law_id": 1,
-            "text": "بیشتر ساکنان معتقدند هر خانواده باید بتواند سهم محصولات کشاورزی خود را بدون محدودیت دریافت کند. آن‌ها می‌گویند مردم برای تولید محصولات زحمت کشیده‌اند و باید اختیار استفاده از حاصل کارشان را داشته باشند."
-            },
-            {
+            "text-fa": "محصولات کشاورزی جزیره در حال حاضر نیاز غذایی مردم را تأمین می‌کنند. با این حال، به دلیل نامشخص بودن وضعیت آب‌وهوا در ماه‌های آینده، میزان محصول موردنیاز برای عبور از فصل سرما قابل پیش‌بینی نیست.",
+            "text": "The island's agricultural products currently meet the food needs of its population. However, due to uncertainty about weather conditions in the coming months, it is difficult to predict how much produce will be needed to get through the cold season."
+        },
+        {
             "law_id": 2,
-            "text": "بیشتر خانواده‌ها ترجیح می‌دهند ساخت‌وساز در مناطق ساحلی آزاد باشد. آن‌ها معتقدند نزدیکی به دریا کیفیت زندگی را بهتر می‌کند و هر خانواده باید بتواند درباره محل زندگی خود تصمیم بگیرد."
-            },
-            {
+            "text-fa": "بخش زیادی از زمین‌های مناسب ساخت‌وساز در نزدیکی ساحل قرار دارند. این مناطق دسترسی مناسبی به دریا و منابع غذایی دارند، اما در فصل طوفان با خطر بالا آمدن آب و آسیب به ساختمان‌ها مواجه‌اند.",
+            "text": "Many of the areas suitable for construction are located near the coast. These areas provide convenient access to the sea and food resources, but during storm season, they are at risk of rising water levels and damage to buildings."
+        },
+        {
             "law_id": 3,
-            "text": "بیشتر ساکنان معتقدند همه افراد باید در کارهای عمومی جزیره سهمی داشته باشند. آن‌ها می‌گویند حتی کسانی که تخصص خاصی ندارند می‌توانند با انجام کارهای ساده‌تر به جامعه کمک کنند."
-            },
-            {
+            "text-fa": "ساکنان جزیره از نظر مهارت، تجربه و توانایی جسمی شرایط متفاوتی دارند. برخی در کارهای فنی و ساختمانی تخصص دارند و برخی تجربه کمتری دارند.",
+            "text": "The island's residents have different levels of skills, experience, and physical abilities. Some specialize in technical and construction work, while others have less experience."
+        },
+        {
             "law_id": 4,
-            "text": "بیشتر ساکنان از استخراج معدن حمایت می‌کنند. آن‌ها معتقدند جزیره برای توسعه و ساخت تجهیزات موردنیاز به مواد اولیه بیشتری احتیاج دارد و نباید از منابع موجود بدون دلیل صرف‌نظر کرد."
-            },
-            {
+            "text-fa": "در بخش مرکزی جزیره معدنی کشف شده که می‌تواند در ساخت ابزار، ساختمان و تجهیزات موردنیاز استفاده شود. منطقه اطراف معدن دارای پوشش گیاهی طبیعی و زیستگاه چند گونه جانوری است. استخراج این معدن می‌تواند دسترسی به مواد اولیه را افزایش دهد.",
+            "text": "A mineral deposit has been discovered in the central part of the island, which could be used to manufacture tools, construct buildings, and produce essential equipment. The area surrounding the deposit contains natural vegetation and serves as a habitat for several animal species. Mining this deposit could increase access to raw materials."
+        },
+        {
             "law_id": 5,
-            "text": "بیشتر ساکنان معتقدند ساخت مدرسه اهمیت بیشتری دارد، چون آموزش می‌تواند در آینده فرصت‌های بیشتری برای فرزندانشان ایجاد کند. با این حال، گروهی از جوانان و خانواده‌ها همچنان خواهان ساخت مرکز تفریحی هستند."
-            },
-            {
+            "text-fa": "منابع مالی و مصالح ساختمانی جزیره محدود است و در حال حاضر امکان اجرای تنها یک پروژه بزرگ وجود دارد. مدرسه می‌تواند زمینه آموزش نسل آینده را فراهم کند و مرکز تفریحی فضایی برای استراحت و تعامل بیشتر ساکنان ایجاد می‌کند.",
+            "text": "The island has limited financial resources and construction materials, making it possible to undertake only one major project at the moment. A school could provide educational opportunities for future generations, while a recreational center would offer residents a place to relax and interact more with one another."
+        },
+        {
             "law_id": 6,
-            "text": "بیشتر ساکنان با کمک به تازه‌واردان موافق‌اند، اما معتقدند این کمک باید متناسب با توانایی و منابع موجود جزیره باشد. آن‌ها می‌گویند افراد تازه‌وارد نیز باید در فعالیت‌های عمومی مشارکت کنند."
-            },
-            {
+            "text-fa": "اخیراً گروهی از افراد به جزیره رسیده‌اند که برای ادامه زندگی به غذا و سرپناه نیاز دارند. این افراد مهارت‌های مختلفی دارند و می‌توانند در فعالیت‌های جزیره مشارکت کنند. با این حال، منابع غذایی و امکانات فعلی برای جمعیت موجود نیز محدود است.",
+            "text": "Recently, a group of people has arrived on the island, and they need food and shelter to continue living there. These newcomers have various skills and can contribute to the island's activities. However, the existing food supplies and facilities are already limited for the current population."
+        },
+        {
             "law_id": 7,
-            "text": "بیشتر ساکنان معتقدند در تعیین مجازات باید شرایط هر فرد بررسی شود. آن‌ها می‌گویند برداشتن غذا برای تأمین نیاز یک خانواده با دزدی برای کسب منفعت شخصی یکسان نیست."
-            },
-            {
+            "text-fa": "انبار عمومی غذا برای تأمین نیازهای ضروری ساکنان ایجاد شده و دسترسی به آن تحت نظارت است. اخیراً یکی از ساکنان بدون اجازه مقداری غذا از انبار برداشته است. بررسی‌ها نشان داده که خانواده این فرد با کمبود مواد غذایی مواجه بوده‌اند.",
+            "text": "A public food storage facility has been established to meet the essential needs of residents, and access to it is monitored. Recently, a resident took some food from the storage facility without permission. Investigations revealed that this person's family had been experiencing food shortages."
+        },
+        {
             "law_id": 8,
-            "text": "بیشتر ساکنان خواهان توسعه مسیرهای ارتباطی هستند. آن‌ها معتقدند مشکلات رفت‌وآمد هر روز زندگی مردم را دشوار می‌کند و بهبود حمل‌ونقل می‌تواند به فعالیت‌های اقتصادی و دسترسی به خدمات مختلف کمک کند."
-            },
-            {
+            "text-fa": "جمعیت جزیره در حال افزایش است، اما هنوز مرکز درمانی مجهزی در آن وجود ندارد. از طرف دیگر، مسیرهای ارتباطی میان مناطق مختلف جزیره وضعیت مناسبی ندارند و انتقال افراد و کالاها با دشواری انجام می‌شود. هر دو موضوع از نیازهای اصلی ساکنان محسوب می‌شوند.",
+            "text": "The island's population is growing, but it still lacks a well-equipped medical center. On the other hand, transportation routes connecting different parts of the island are in poor condition, making the movement of people and goods difficult. Both issues are considered major needs of the residents."
+        },
+        {
             "law_id": 9,
-            "text": "بیشتر ساکنان با ممنوعیت کامل شنا مخالف‌اند. آن‌ها معتقدند ساحل یکی از معدود مکان‌های تفریحی جزیره است و بهتر است به‌جای ممنوعیت، شرایط ایمن‌تری برای استفاده از آن فراهم شود."
-            },
-            {
+            "text-fa": "یکی از سواحل جزیره به دلیل آب زلال و موقعیت جغرافیایی مناسب، به محل محبوب شنا و تفریح تبدیل شده است. بررسی‌های انجام‌شده نشان می‌دهد جریان‌های زیرآبی در این منطقه گاهی تغییر می‌کنند و می‌توانند برای شناگران خطرناک باشند. با وجود هشدارهای موجود، این ساحل همچنان مورد استفاده مردم قرار می‌گیرد.",
+            "text": "One of the island's beaches has become a popular swimming and recreational destination due to its clear water and favorable geographical location. Studies have shown that underwater currents in this area sometimes change and can pose dangers to swimmers. Despite existing warnings, people continue to use this beach."
+        },
+        {
             "law_id": 10,
-            "text": "بیشتر ساکنان معتقدند نجات افراد گرفتار باید در اولویت قرار بگیرد. آن‌ها می‌گویند جامعه نباید اعضای خود را در شرایط دشوار تنها بگذارد، حتی اگر عملیات نجات خطراتی به همراه داشته باشد."
-            }
-        ]
-    }
-  ]
+            "text-fa": "گروهی از ساکنان در منطقه‌ای دورافتاده از جزیره گرفتار شده‌اند و امکان بازگشت مستقل ندارند. مسیر دسترسی به این منطقه دشوار است و عملیات نجات به تجهیزات و نیروی انسانی نیاز دارد. گروه امداد اعلام کرده که شرایط این عملیات با خطراتی برای امدادگران همراه است.",
+            "text": "A group of residents is stranded in a remote area of the island and cannot return on their own. Access to this area is difficult, and a rescue operation requires equipment and personnel. The rescue team has stated that the operation involves risks to the rescuers."
+        }]
+    ,"public_opinion": [
+        {
+            "law_id": 1,
+            "text-fa": "بیشتر ساکنان معتقدند هر خانواده باید بتواند سهم محصولات کشاورزی خود را بدون محدودیت دریافت کند. آن‌ها می‌گویند مردم برای تولید محصولات زحمت کشیده‌اند و باید اختیار استفاده از حاصل کارشان را داشته باشند.",
+            "text": "Most residents believe that every family should be able to receive its share of agricultural products without restrictions. They argue that people have worked hard to produce these goods and should have the freedom to decide how to use the fruits of their labor."
+        },
+        {
+            "law_id": 2,
+            "text-fa": "بیشتر خانواده‌ها ترجیح می‌دهند ساخت‌وساز در مناطق ساحلی آزاد باشد. آن‌ها معتقدند نزدیکی به دریا کیفیت زندگی را بهتر می‌کند و هر خانواده باید بتواند درباره محل زندگی خود تصمیم بگیرد.",
+            "text": "Most families prefer construction in coastal areas to remain unrestricted. They believe that living near the sea improves quality of life and that every family should be free to decide where to live."
+        },
+        {
+            "law_id": 3,
+            "text-fa": "بیشتر ساکنان معتقدند همه افراد باید در کارهای عمومی جزیره سهمی داشته باشند. آن‌ها می‌گویند حتی کسانی که تخصص خاصی ندارند می‌توانند با انجام کارهای ساده‌تر به جامعه کمک کنند.",
+            "text": "Most residents believe that everyone should contribute to the island's public work. They argue that even those without specialized skills can help the community by performing simpler tasks."
+        },
+        {
+            "law_id": 4,
+            "text-fa": "بیشتر ساکنان از استخراج معدن حمایت می‌کنند. آن‌ها معتقدند جزیره برای توسعه و ساخت تجهیزات موردنیاز به مواد اولیه بیشتری احتیاج دارد و نباید از منابع موجود بدون دلیل صرف‌نظر کرد.",
+            "text": "Most residents support mining activities. They believe that the island needs more raw materials for development and the production of necessary equipment, and that available resources should not be left unused without a valid reason."
+        },
+        {
+            "law_id": 5,
+            "text-fa": "بیشتر ساکنان معتقدند ساخت مدرسه اهمیت بیشتری دارد، چون آموزش می‌تواند در آینده فرصت‌های بیشتری برای فرزندانشان ایجاد کند. با این حال، گروهی از جوانان و خانواده‌ها همچنان خواهان ساخت مرکز تفریحی هستند.",
+            "text": "Most residents believe that building a school is more important because education can create more opportunities for their children in the future. However, a group of young people and families still support the construction of a recreational center."
+        },
+        {
+            "law_id": 6,
+            "text-fa": "بیشتر ساکنان با کمک به تازه‌واردان موافق‌اند، اما معتقدند این کمک باید متناسب با توانایی و منابع موجود جزیره باشد. آن‌ها می‌گویند افراد تازه‌وارد نیز باید در فعالیت‌های عمومی مشارکت کنند.",
+            "text": "Most residents agree with helping newcomers, but believe that such assistance should be proportional to the island's available resources and capabilities. They argue that newcomers should also participate in public activities."
+        },
+        {
+            "law_id": 7,
+            "text-fa": "بیشتر ساکنان معتقدند در تعیین مجازات باید شرایط هر فرد بررسی شود. آن‌ها می‌گویند برداشتن غذا برای تأمین نیاز یک خانواده با دزدی برای کسب منفعت شخصی یکسان نیست.",
+            "text": "Most residents believe that each person's circumstances should be considered when determining punishment. They argue that taking food to meet a family's basic needs is not the same as stealing for personal gain."
+        },
+        {
+            "law_id": 8,
+            "text-fa": "بیشتر ساکنان خواهان توسعه مسیرهای ارتباطی هستند. آن‌ها معتقدند مشکلات رفت‌وآمد هر روز زندگی مردم را دشوار می‌کند و بهبود حمل‌ونقل می‌تواند به فعالیت‌های اقتصادی و دسترسی به خدمات مختلف کمک کند.",
+            "text": "Most residents support the development of transportation routes. They believe that transportation difficulties make people's daily lives harder and that improving transportation can support economic activities and provide better access to various services."
+        },
+        {
+            "law_id": 9,
+            "text-fa": "بیشتر ساکنان با ممنوعیت کامل شنا مخالف‌اند. آن‌ها معتقدند ساحل یکی از معدود مکان‌های تفریحی جزیره است و بهتر است به‌جای ممنوعیت، شرایط ایمن‌تری برای استفاده از آن فراهم شود.",
+            "text": "Most residents oppose a complete swimming ban. They believe that the beach is one of the few recreational places on the island and that safer conditions should be established for its use instead of imposing a ban."
+        },
+        {
+            "law_id": 10,
+            "text-fa": "بیشتر ساکنان معتقدند نجات افراد گرفتار باید در اولویت قرار بگیرد. آن‌ها می‌گویند جامعه نباید اعضای خود را در شرایط دشوار تنها بگذارد، حتی اگر عملیات نجات خطراتی به همراه داشته باشد.",
+            "text": "Most residents believe that rescuing stranded individuals should be a priority. They argue that a community should not abandon its members in difficult situations, even if rescue operations involve certain risks."
+        }]
 }

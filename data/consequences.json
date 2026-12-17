@@ -1,334 +1,372 @@
-{
-  "consequences": [
-    {
-      "law_id": 1,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 25,
-          "neutral": 12,
-          "opposition": 63,
-          "consequence": "بخش زیادی از کشاورزان از اجبار به تحویل بخشی از محصولاتشان ناراضی شدند. تعدادی از خانواده‌ها این قانون را محدودکننده اختیار شخصی خود دانستند و اعتراض‌هایی در میان ساکنان شکل گرفت."
-        },
-        {
-          "option_id": 2,
-          "support": 76,
-          "neutral": 15,
-          "opposition": 9,
-          "consequence": "بسیاری از خانواده‌ها داوطلبانه بخشی از محصولات خود را ذخیره کردند. گروهی از کشاورزان نیز برای جمع‌آوری و نگهداری محصولات اضافی همکاری کردند."
-        },
-        {
-          "option_id": 3,
-          "support": 68,
-          "neutral": 22,
-          "opposition": 10,
-          "consequence": "محصولات کشاورزی میان خانواده‌ها تقسیم شد و بیشتر ساکنان سهم خود را دریافت کردند. خانواده‌ها از امکان استفاده مستقیم از محصولات تولیدشده رضایت نشان دادند."
-        },
-        {
-          "option_id": 4,
-          "support": 31,
-          "neutral": 14,
-          "opposition": 55,
-          "consequence": "تمام محصولات به انبار عمومی منتقل شدند. بسیاری از خانواده‌ها از محدود شدن دسترسی مستقیم به محصولات خود ناراضی بودند و اختلاف‌هایی درباره نحوه توزیع غذا شکل گرفت."
-        }
-      ]
-    },
-    {
-      "law_id": 2,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 18,
-          "neutral": 12,
-          "opposition": 70,
-          "consequence": "ساخت خانه در مناطق ساحلی متوقف شد. خانواده‌هایی که زمین ساحلی برای سکونت انتخاب کرده بودند مجبور به تغییر برنامه‌های خود شدند و اعتراض‌هایی نسبت به محدودیت ساخت‌وساز شکل گرفت."
-        },
-        {
-          "option_id": 2,
-          "support": 76,
-          "neutral": 12,
-          "opposition": 12,
-          "consequence": "خانواده‌ها آزادانه زمین‌های ساحلی را برای ساخت خانه انتخاب کردند. ساخت‌وساز در نزدیکی دریا افزایش یافت و ساکنان بیشتری در مناطق ساحلی مستقر شدند."
-        },
-        {
-          "option_id": 3,
-          "support": 58,
-          "neutral": 24,
-          "opposition": 18,
-          "consequence": "ساخت خانه در مناطق ساحلی با رعایت استانداردهای ایمنی آغاز شد. خانواده‌ها توانستند در نزدیکی دریا زندگی کنند و گروهی از سازندگان نیز به اجرای روش‌های ایمن‌تر ساخت‌وساز روی آوردند."
-        },
-        {
-          "option_id": 4,
-          "support": 39,
-          "neutral": 35,
-          "opposition": 26,
-          "consequence": "مناطق مشخصی برای ساخت خانه تعیین شدند. برخی خانواده‌ها از نظم ایجادشده استقبال کردند و گروهی دیگر از محدود شدن انتخاب محل سکونت خود ناراضی بودند."
-        }
-      ]
-    },
-    {
-      "law_id": 3,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 55,
-          "neutral": 25,
-          "opposition": 20,
-          "consequence": "افراد متخصص مسئولیت فعالیت‌های مرتبط با مهارت خود را بر عهده گرفتند. بسیاری از کارهای فنی و ساختمانی با حضور افراد باتجربه انجام شد و برخی ساکنان در فعالیت‌های تخصصی نقش کمتری پیدا کردند."
-        },
-        {
-          "option_id": 2,
-          "support": 73,
-          "neutral": 15,
-          "opposition": 12,
-          "consequence": "تمام ساکنان موظف به مشارکت در فعالیت‌های عمومی شدند. افراد بیشتری در نظافت، ساخت‌وساز و تأمین نیازهای جزیره حضور پیدا کردند و مسئولیت کارهای عمومی میان خانواده‌ها تقسیم شد."
-        },
-        {
-          "option_id": 3,
-          "support": 61,
-          "neutral": 24,
-          "opposition": 15,
-          "consequence": "فعالیت‌های عمومی بر اساس انتخاب داوطلبانه افراد انجام شد. گروهی از ساکنان با علاقه در کارها شرکت کردند و برخی فعالیت‌ها با تعداد محدودی نیروی داوطلب پیش رفت."
-        },
-        {
-          "option_id": 4,
-          "support": 82,
-          "neutral": 11,
-          "opposition": 7,
-          "consequence": "افراد متخصص مسئولیت‌های تخصصی را بر عهده گرفتند و سایر ساکنان نیز در فعالیت‌های عمومی مشارکت کردند. تقسیم وظایف میان مردم شکل منظم‌تری پیدا کرد و افراد بیشتری در امور جزیره نقش گرفتند."
-        }
-      ]
-    },
-    {
-      "law_id": 4,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 22,
-          "neutral": 18,
-          "opposition": 60,
-          "consequence": "فعالیت معدنی در جزیره آغاز نشد. گروهی از ساکنان که انتظار دسترسی به مواد اولیه جدید را داشتند از این تصمیم ناراضی شدند و معدن همچنان دست‌نخورده باقی ماند."
-        },
-        {
-          "option_id": 2,
-          "support": 64,
-          "neutral": 15,
-          "opposition": 21,
-          "consequence": "استخراج معدن بدون محدودیت آغاز شد. فرصت‌های شغلی جدیدی برای ساکنان ایجاد شد و مواد معدنی بیشتری برای ساخت ابزار و تجهیزات در اختیار مردم قرار گرفت."
-        },
-        {
-          "option_id": 3,
-          "support": 72,
-          "neutral": 17,
-          "opposition": 11,
-          "consequence": "استخراج معدن با نظارت مسئولان آغاز شد. گروهی از ساکنان در فعالیت‌های معدنی مشغول شدند و دسترسی به مواد اولیه موردنیاز افزایش یافت."
-        },
-        {
-          "option_id": 4,
-          "support": 58,
-          "neutral": 27,
-          "opposition": 15,
-          "consequence": "فعالیت معدنی پس از تعیین تعهدات زیست‌محیطی آغاز شد. گروهی از ساکنان در استخراج و بازسازی مناطق آسیب‌دیده مشارکت کردند و روند بهره‌برداری از معدن با مقررات مشخصی همراه شد."
-        }
-      ]
-    },
-    {
-      "law_id": 5,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 72,
-          "neutral": 16,
-          "opposition": 12,
-          "consequence": "بودجه ساخت مدرسه اختصاص داده شد و عملیات ساخت آن آغاز شد. خانواده‌های دارای فرزند از این تصمیم استقبال کردند و گروهی از ساکنان برای آماده‌سازی فضای آموزشی داوطلب شدند."
-        },
-        {
-          "option_id": 2,
-          "support": 43,
-          "neutral": 24,
-          "opposition": 33,
-          "consequence": "ساخت مرکز تفریحی آغاز شد. جوانان و خانواده‌های علاقه‌مند به فعالیت‌های اجتماعی از این تصمیم استقبال کردند، اما گروهی از والدین نسبت به عقب افتادن ساخت مدرسه اعتراض کردند."
-        },
-        {
-          "option_id": 3,
-          "support": 64,
-          "neutral": 22,
-          "opposition": 14,
-          "consequence": "بودجه میان ساخت مدرسه و مرکز تفریحی تقسیم شد. هر دو پروژه آغاز شدند و گروه‌های مختلفی از ساکنان از اختصاص منابع به هر دو نیاز حمایت کردند."
-        },
-        {
-          "option_id": 4,
-          "support": 57,
-          "neutral": 29,
-          "opposition": 14,
-          "consequence": "رأی‌گیری عمومی برگزار شد و مردم درباره اولویت پروژه‌ها نظر دادند. خانواده‌های دارای فرزند و علاقه‌مندان به امکانات تفریحی در رأی‌گیری شرکت کردند و نتیجه انتخابات مبنای انتخاب پروژه قرار گرفت."
-        }
-      ]
-    },
-    {
-      "law_id": 6,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 65,
-          "neutral": 20,
-          "opposition": 15,
-          "consequence": "بخشی از غذا و امکانات عمومی به تازه‌واردان اختصاص یافت. افراد تازه‌وارد سرپناه و غذای اولیه دریافت کردند و تعدادی از ساکنان برای کمک به اسکان آن‌ها همکاری کردند."
-        },
-        {
-          "option_id": 2,
-          "support": 19,
-          "neutral": 16,
-          "opposition": 65,
-          "consequence": "تازه‌واردان از دریافت منابع عمومی محروم شدند. گروهی از ساکنان نسبت به این تصمیم اعتراض کردند و تعدادی از افراد به‌صورت شخصی به تازه‌واردان کمک رساندند."
-        },
-        {
-          "option_id": 3,
-          "support": 58,
-          "neutral": 29,
-          "opposition": 13,
-          "consequence": "کمک به تازه‌واردان به داوطلبان سپرده شد. گروهی از خانواده‌ها غذا و امکانات اولیه در اختیار آن‌ها قرار دادند و تعدادی از ساکنان نیز در ساخت سرپناه مشارکت کردند."
-        },
-        {
-          "option_id": 4,
-          "support": 78,
-          "neutral": 13,
-          "opposition": 9,
-          "consequence": "تازه‌واردان پس از پذیرش مسئولیت مشارکت در فعالیت‌های جزیره اسکان داده شدند. تعدادی از آن‌ها در کشاورزی، ساخت‌وساز و فعالیت‌های عمومی مشغول شدند و ارتباط بیشتری با ساکنان قدیمی برقرار کردند."
-        }
-      ]
-    },
-    {
-      "law_id": 7,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 35,
-          "neutral": 23,
-          "opposition": 42,
-          "consequence": "برای تمام موارد دزدی مجازات یکسان تعیین شد. بخشی از مردم از برخورد قاطع با تخلف حمایت کردند و گروهی دیگر نسبت به نادیده گرفته شدن شرایط خانواده فرد متخلف اعتراض کردند."
-        },
-        {
-          "option_id": 2,
-          "support": 79,
-          "neutral": 13,
-          "opposition": 8,
-          "consequence": "شرایط و انگیزه فرد متخلف در تعیین مجازات بررسی شد. بسیاری از ساکنان از توجه به وضعیت خانواده او استقبال کردند و رسیدگی به تخلف با بررسی جزئیات زندگی فرد همراه شد."
-        },
-        {
-          "option_id": 3,
-          "support": 66,
-          "neutral": 23,
-          "opposition": 11,
-          "consequence": "فرد متخلف موظف به جبران غذای برداشته‌شده شد. بخشی از ساکنان این تصمیم را راهی برای بازگرداندن خسارت دانستند و فرد نیز برای جبران آن به فعالیت عمومی مشغول شد."
-        },
-        {
-          "option_id": 4,
-          "support": 42,
-          "neutral": 30,
-          "opposition": 28,
-          "consequence": "مردم درباره مجازات فرد متخلف رأی دادند. ساکنان در جلسه عمومی دیدگاه‌های خود را مطرح کردند و نتیجه رأی‌گیری مبنای تعیین مجازات قرار گرفت."
-        }
-      ]
-    },
-    {
-      "law_id": 8,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 39,
-          "neutral": 20,
-          "opposition": 41,
-          "consequence": "تمام بودجه به ساخت مرکز درمانی اختصاص یافت. خانواده‌های دارای سالمند و کودکان از آغاز پروژه استقبال کردند، اما ساکنان مناطق دورافتاده از ادامه دشواری رفت‌وآمد ناراضی ماندند."
-        },
-        {
-          "option_id": 2,
-          "support": 74,
-          "neutral": 16,
-          "opposition": 10,
-          "consequence": "بودجه توسعه مسیرهای ارتباطی اختصاص یافت. عملیات بهسازی راه‌ها آغاز شد و رفت‌وآمد میان مناطق مختلف جزیره برای مردم و انتقال کالاها آسان‌تر شد."
-        },
-        {
-          "option_id": 3,
-          "support": 61,
-          "neutral": 27,
-          "opposition": 12,
-          "consequence": "بودجه میان مرکز درمانی و توسعه حمل‌ونقل تقسیم شد. ساخت مرکز درمانی و بهسازی مسیرها به‌صورت هم‌زمان آغاز شد و هر دو گروه از ساکنان شاهد شروع پروژه موردنظر خود بودند."
-        },
-        {
-          "option_id": 4,
-          "support": 23,
-          "neutral": 19,
-          "opposition": 58,
-          "consequence": "اجرای هر دو پروژه به تعویق افتاد. مشکلات رفت‌وآمد و کمبود امکانات درمانی ادامه پیدا کرد و بسیاری از ساکنان از تأخیر در رسیدگی به نیازهای روزمره ناراضی شدند."
-        }
-      ]
-    },
-    {
-      "law_id": 9,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 15,
-          "neutral": 17,
-          "opposition": 68,
-          "consequence": "شنا در ساحل محبوب جزیره ممنوع شد. بسیاری از خانواده‌ها و جوانان از دست دادن محل تفریح موردعلاقه خود ناراضی شدند و تعدادی از ساکنان خواستار بازنگری در قانون شدند."
-        },
-        {
-          "option_id": 2,
-          "support": 49,
-          "neutral": 25,
-          "opposition": 26,
-          "consequence": "شنا در ساحل بدون محدودیت قانونی ادامه پیدا کرد. مردم همچنان برای تفریح به ساحل رفتند و استفاده از آن به روال قبلی ادامه یافت."
-        },
-        {
-          "option_id": 3,
-          "support": 78,
-          "neutral": 14,
-          "opposition": 8,
-          "consequence": "شنا در ساحل با حضور نیروهای نجات مجاز شد. خانواده‌ها با اطمینان بیشتری از ساحل استفاده کردند و تعدادی از ساکنان برای فعالیت در گروه نجات آموزش دیدند."
-        },
-        {
-          "option_id": 4,
-          "support": 73,
-          "neutral": 17,
-          "opposition": 10,
-          "consequence": "ساعات و شرایط مجاز شنا مشخص شد. مردم در زمان‌های تعیین‌شده از ساحل استفاده کردند و تابلوهای هشدار و اطلاع‌رسانی در نقاط مختلف ساحل نصب شد."
-        }
-      ]
-    },
-    {
-      "law_id": 10,
-      "options": [
-        {
-          "option_id": 1,
-          "support": 76,
-          "neutral": 13,
-          "opposition": 11,
-          "consequence": "اعزام گروه نجات در تمام شرایط اجباری شد. امدادگران برای نجات افراد گرفتار اعزام شدند و بسیاری از ساکنان از اقدام سریع برای کمک به هم‌جزیره‌ای‌های خود حمایت کردند."
-        },
-        {
-          "option_id": 2,
-          "support": 69,
-          "neutral": 20,
-          "opposition": 11,
-          "consequence": "تصمیم نهایی درباره اعزام به اعضای گروه نجات سپرده شد. امدادگران شرایط مأموریت را بررسی کردند و مسئولیت تصمیم‌گیری درباره عملیات را بر عهده گرفتند."
-        },
-        {
-          "option_id": 3,
-          "support": 48,
-          "neutral": 31,
-          "opposition": 21,
-          "consequence": "اعزام گروه نجات به وجود حداقل شرایط ایمنی وابسته شد. امدادگران پیش از شروع مأموریت تجهیزات و مسیر دسترسی را بررسی کردند و مردم درباره محدودیت‌های عملیات نجات بحث کردند."
-        },
-        {
-          "option_id": 4,
-          "support": 63,
-          "neutral": 24,
-          "opposition": 13,
-          "consequence": "فراخوان عمومی برای تشکیل گروه نجات منتشر شد. تعدادی از ساکنان برای شرکت در عملیات اعلام آمادگی کردند و گروهی از داوطلبان برای آموزش و همکاری با امدادگران ثبت‌نام کردند."
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "law_id": 1,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 25,
+        "neutral": 12,
+        "opposition": 63,
+        "consequence-fa": "بخش زیادی از کشاورزان از اجبار به تحویل بخشی از محصولاتشان ناراضی شدند. تعدادی از خانواده‌ها این قانون را محدودکننده اختیار شخصی خود دانستند و اعتراض‌هایی در میان ساکنان شکل گرفت.",
+        "consequence": "Many farmers were dissatisfied with being forced to hand over part of their produce. Some families considered the law a restriction on their personal freedom, leading to protests among the residents."
+      },
+      {
+        "option_index": 1,
+        "support": 76,
+        "neutral": 15,
+        "opposition": 9,
+        "consequence-fa": "بسیاری از خانواده‌ها داوطلبانه بخشی از محصولات خود را ذخیره کردند. گروهی از کشاورزان نیز برای جمع‌آوری و نگهداری محصولات اضافی همکاری کردند.",
+        "consequence": "Many families voluntarily stored part of their produce. Some farmers also worked together to collect and preserve the surplus products."
+      },
+      {
+        "option_index": 2,
+        "support": 68,
+        "neutral": 22,
+        "opposition": 10,
+        "consequence-fa": "محصولات کشاورزی میان خانواده‌ها تقسیم شد و بیشتر ساکنان سهم خود را دریافت کردند. خانواده‌ها از امکان استفاده مستقیم از محصولات تولیدشده رضایت نشان دادند.",
+        "consequence": "Agricultural products were distributed among families, and most residents received their share. Families expressed satisfaction with being able to use the produce directly."
+      },
+      {
+        "option_index": 3,
+        "support": 31,
+        "neutral": 14,
+        "opposition": 55,
+        "consequence-fa": "تمام محصولات به انبار عمومی منتقل شدند. بسیاری از خانواده‌ها از محدود شدن دسترسی مستقیم به محصولات خود ناراضی بودند و اختلاف‌هایی درباره نحوه توزیع غذا شکل گرفت.",
+        "consequence": "All products were transferred to a public warehouse. Many families were dissatisfied with having their direct access to their produce restricted, and disagreements arose over how food should be distributed."
+      }
+    ]
+  },
+  {
+    "law_id": 2,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 18,
+        "neutral": 12,
+        "opposition": 70,
+        "consequence-fa": "ساخت خانه در مناطق ساحلی متوقف شد. خانواده‌هایی که زمین ساحلی برای سکونت انتخاب کرده بودند مجبور به تغییر برنامه‌های خود شدند و اعتراض‌هایی نسبت به محدودیت ساخت‌وساز شکل گرفت.",
+        "consequence": "House construction in coastal areas was halted. Families who had chosen coastal land for their homes were forced to change their plans, and protests arose over the construction restrictions."
+      },
+      {
+        "option_index": 1,
+        "support": 76,
+        "neutral": 12,
+        "opposition": 12,
+        "consequence-fa": "خانواده‌ها آزادانه زمین‌های ساحلی را برای ساخت خانه انتخاب کردند. ساخت‌وساز در نزدیکی دریا افزایش یافت و ساکنان بیشتری در مناطق ساحلی مستقر شدند.",
+        "consequence": "Families were free to choose coastal plots for building their homes. Construction near the sea increased, and more residents settled in coastal areas."
+      },
+      {
+        "option_index": 2,
+        "support": 58,
+        "neutral": 24,
+        "opposition": 18,
+        "consequence-fa": "ساخت خانه در مناطق ساحلی با رعایت استانداردهای ایمنی آغاز شد. خانواده‌ها توانستند در نزدیکی دریا زندگی کنند و گروهی از سازندگان نیز به اجرای روش‌های ایمن‌تر ساخت‌وساز روی آوردند.",
+        "consequence": "House construction in coastal areas began under safety standards. Families were able to live near the sea, while some builders adopted safer construction methods."
+      },
+      {
+        "option_index": 3,
+        "support": 39,
+        "neutral": 35,
+        "opposition": 26,
+        "consequence-fa": "مناطق مشخصی برای ساخت خانه تعیین شدند. برخی خانواده‌ها از نظم ایجادشده استقبال کردند و گروهی دیگر از محدود شدن انتخاب محل سکونت خود ناراضی بودند.",
+        "consequence": "Specific areas were designated for house construction. Some families welcomed the resulting order, while others were dissatisfied with the restrictions on their choice of where to live."
+      }
+    ]
+  },
+  {
+    "law_id": 3,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 55,
+        "neutral": 25,
+        "opposition": 20,
+        "consequence-fa": "افراد متخصص مسئولیت فعالیت‌های مرتبط با مهارت خود را بر عهده گرفتند. بسیاری از کارهای فنی و ساختمانی با حضور افراد باتجربه انجام شد و برخی ساکنان در فعالیت‌های تخصصی نقش کمتری پیدا کردند.",
+        "consequence": "Skilled individuals took responsibility for activities related to their expertise. Many technical and construction tasks were carried out by experienced people, while some residents had a smaller role in specialized activities."
+      },
+      {
+        "option_index": 1,
+        "support": 73,
+        "neutral": 15,
+        "opposition": 12,
+        "consequence-fa": "تمام ساکنان موظف به مشارکت در فعالیت‌های عمومی شدند. افراد بیشتری در نظافت، ساخت‌وساز و تأمین نیازهای جزیره حضور پیدا کردند و مسئولیت کارهای عمومی میان خانواده‌ها تقسیم شد.",
+        "consequence": "All residents were required to participate in public activities. More people took part in cleaning, construction, and meeting the island's needs, and responsibility for public tasks was shared among families."
+      },
+      {
+        "option_index": 2,
+        "support": 61,
+        "neutral": 24,
+        "opposition": 15,
+        "consequence-fa": "فعالیت‌های عمومی بر اساس انتخاب داوطلبانه افراد انجام شد. گروهی از ساکنان با علاقه در کارها شرکت کردند و برخی فعالیت‌ها با تعداد محدودی نیروی داوطلب پیش رفت.",
+        "consequence": "Public activities were carried out through voluntary participation. Some residents willingly took part, while certain activities had to proceed with a limited number of volunteers."
+      },
+      {
+        "option_index": 3,
+        "support": 82,
+        "neutral": 11,
+        "opposition": 7,
+        "consequence-fa": "افراد متخصص مسئولیت‌های تخصصی را بر عهده گرفتند و سایر ساکنان نیز در فعالیت‌های عمومی مشارکت کردند. تقسیم وظایف میان مردم شکل منظم‌تری پیدا کرد و افراد بیشتری در امور جزیره نقش گرفتند.",
+        "consequence": "Skilled individuals took on specialized responsibilities, while other residents participated in public activities. The division of tasks became more organized, and more people took part in the island's affairs."
+      }
+    ]
+  },
+  {
+    "law_id": 4,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 22,
+        "neutral": 18,
+        "opposition": 60,
+        "consequence-fa": "فعالیت معدنی در جزیره آغاز نشد. گروهی از ساکنان که انتظار دسترسی به مواد اولیه جدید را داشتند از این تصمیم ناراضی شدند و معدن همچنان دست‌نخورده باقی ماند.",
+        "consequence": "Mining activities did not begin on the island. Some residents who had expected access to new raw materials were dissatisfied with the decision, and the mine remained untouched."
+      },
+      {
+        "option_index": 1,
+        "support": 64,
+        "neutral": 15,
+        "opposition": 21,
+        "consequence-fa": "استخراج معدن بدون محدودیت آغاز شد. فرصت‌های شغلی جدیدی برای ساکنان ایجاد شد و مواد معدنی بیشتری برای ساخت ابزار و تجهیزات در اختیار مردم قرار گرفت.",
+        "consequence": "Unrestricted mining began. New job opportunities were created for residents, and more minerals became available for making tools and equipment."
+      },
+      {
+        "option_index": 2,
+        "support": 72,
+        "neutral": 17,
+        "opposition": 11,
+        "consequence-fa": "استخراج معدن با نظارت مسئولان آغاز شد. گروهی از ساکنان در فعالیت‌های معدنی مشغول شدند و دسترسی به مواد اولیه موردنیاز افزایش یافت.",
+        "consequence": "Mining began under the supervision of the authorities. Some residents found work in mining activities, and access to necessary raw materials increased."
+      },
+      {
+        "option_index": 3,
+        "support": 58,
+        "neutral": 27,
+        "opposition": 15,
+        "consequence-fa": "فعالیت معدنی پس از تعیین تعهدات زیست‌محیطی آغاز شد. گروهی از ساکنان در استخراج و بازسازی مناطق آسیب‌دیده مشارکت کردند و روند بهره‌برداری از معدن با مقررات مشخصی همراه شد.",
+        "consequence": "Mining began after environmental obligations were established. Some residents took part in extraction and the restoration of damaged areas, and mining operations were conducted under specific regulations."
+      }
+    ]
+  },
+  {
+    "law_id": 5,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 72,
+        "neutral": 16,
+        "opposition": 12,
+        "consequence-fa": "بودجه ساخت مدرسه اختصاص داده شد و عملیات ساخت آن آغاز شد. خانواده‌های دارای فرزند از این تصمیم استقبال کردند و گروهی از ساکنان برای آماده‌سازی فضای آموزشی داوطلب شدند.",
+        "consequence": "The budget was allocated to building a school, and construction began. Families with children welcomed the decision, and some residents volunteered to help prepare the educational facility."
+      },
+      {
+        "option_index": 1,
+        "support": 43,
+        "neutral": 24,
+        "opposition": 33,
+        "consequence-fa": "ساخت مرکز تفریحی آغاز شد. جوانان و خانواده‌های علاقه‌مند به فعالیت‌های اجتماعی از این تصمیم استقبال کردند، اما گروهی از والدین نسبت به عقب افتادن ساخت مدرسه اعتراض کردند.",
+        "consequence": "Construction of a recreational center began. Young people and families interested in social activities welcomed the decision, but some parents protested the delay in building a school."
+      },
+      {
+        "option_index": 2,
+        "support": 64,
+        "neutral": 22,
+        "opposition": 14,
+        "consequence-fa": "بودجه میان ساخت مدرسه و مرکز تفریحی تقسیم شد. هر دو پروژه آغاز شدند و گروه‌های مختلفی از ساکنان از اختصاص منابع به هر دو نیاز حمایت کردند.",
+        "consequence": "The budget was divided between building a school and a recreational center. Both projects began, and different groups of residents supported allocating resources to both needs."
+      },
+      {
+        "option_index": 3,
+        "support": 57,
+        "neutral": 29,
+        "opposition": 14,
+        "consequence-fa": "رأی‌گیری عمومی برگزار شد و مردم درباره اولویت پروژه‌ها نظر دادند. خانواده‌های دارای فرزند و علاقه‌مندان به امکانات تفریحی در رأی‌گیری شرکت کردند و نتیجه انتخابات مبنای انتخاب پروژه قرار گرفت.",
+        "consequence": "A public vote was held, allowing residents to express their views on the projects' priorities. Families with children and those interested in recreational facilities took part, and the voting result determined which project would be selected."
+      }
+    ]
+  },
+  {
+    "law_id": 6,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 65,
+        "neutral": 20,
+        "opposition": 15,
+        "consequence-fa": "بخشی از غذا و امکانات عمومی به تازه‌واردان اختصاص یافت. افراد تازه‌وارد سرپناه و غذای اولیه دریافت کردند و تعدادی از ساکنان برای کمک به اسکان آن‌ها همکاری کردند.",
+        "consequence": "Part of the food and public resources was allocated to newcomers. They received shelter and basic food supplies, and some residents helped them settle in."
+      },
+      {
+        "option_index": 1,
+        "support": 19,
+        "neutral": 16,
+        "opposition": 65,
+        "consequence-fa": "تازه‌واردان از دریافت منابع عمومی محروم شدند. گروهی از ساکنان نسبت به این تصمیم اعتراض کردند و تعدادی از افراد به‌صورت شخصی به تازه‌واردان کمک رساندند.",
+        "consequence": "Newcomers were denied access to public resources. Some residents protested the decision, while a number of individuals provided help to newcomers privately."
+      },
+      {
+        "option_index": 2,
+        "support": 58,
+        "neutral": 29,
+        "opposition": 13,
+        "consequence-fa": "کمک به تازه‌واردان به داوطلبان سپرده شد. گروهی از خانواده‌ها غذا و امکانات اولیه در اختیار آن‌ها قرار دادند و تعدادی از ساکنان نیز در ساخت سرپناه مشارکت کردند.",
+        "consequence": "Assistance to newcomers was left to volunteers. Some families provided them with food and basic supplies, while several residents helped build shelters."
+      },
+      {
+        "option_index": 3,
+        "support": 78,
+        "neutral": 13,
+        "opposition": 9,
+        "consequence-fa": "تازه‌واردان پس از پذیرش مسئولیت مشارکت در فعالیت‌های جزیره اسکان داده شدند. تعدادی از آن‌ها در کشاورزی، ساخت‌وساز و فعالیت‌های عمومی مشغول شدند و ارتباط بیشتری با ساکنان قدیمی برقرار کردند.",
+        "consequence": "Newcomers were settled on the island after agreeing to contribute to its activities. Some of them began working in agriculture, construction, and public services, building stronger relationships with longtime residents."
+      }
+    ]
+  },
+  {
+    "law_id": 7,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 35,
+        "neutral": 23,
+        "opposition": 42,
+        "consequence-fa": "برای تمام موارد دزدی مجازات یکسان تعیین شد. بخشی از مردم از برخورد قاطع با تخلف حمایت کردند و گروهی دیگر نسبت به نادیده گرفته شدن شرایط خانواده فرد متخلف اعتراض کردند.",
+        "consequence": "The same punishment was established for all cases of theft. Some residents supported taking a firm stance against violations, while others objected to the circumstances of the offender's family being ignored."
+      },
+      {
+        "option_index": 1,
+        "support": 79,
+        "neutral": 13,
+        "opposition": 8,
+        "consequence-fa": "شرایط و انگیزه فرد متخلف در تعیین مجازات بررسی شد. بسیاری از ساکنان از توجه به وضعیت خانواده او استقبال کردند و رسیدگی به تخلف با بررسی جزئیات زندگی فرد همراه شد.",
+        "consequence": "The offender's circumstances and motives were considered when determining the punishment. Many residents welcomed the consideration given to the offender's family situation, and each case was examined in light of the details of the person's life."
+      },
+      {
+        "option_index": 2,
+        "support": 66,
+        "neutral": 23,
+        "opposition": 11,
+        "consequence-fa": "فرد متخلف موظف به جبران غذای برداشته‌شده شد. بخشی از ساکنان این تصمیم را راهی برای بازگرداندن خسارت دانستند و فرد نیز برای جبران آن به فعالیت عمومی مشغول شد.",
+        "consequence": "The offender was required to compensate for the food that had been taken. Some residents considered this a way to make up for the loss, and the individual took part in public work to provide compensation."
+      },
+      {
+        "option_index": 3,
+        "support": 42,
+        "neutral": 30,
+        "opposition": 28,
+        "consequence-fa": "مردم درباره مجازات فرد متخلف رأی دادند. ساکنان در جلسه عمومی دیدگاه‌های خود را مطرح کردند و نتیجه رأی‌گیری مبنای تعیین مجازات قرار گرفت.",
+        "consequence": "Residents voted on the offender's punishment. They shared their views during a public meeting, and the voting result served as the basis for determining the punishment."
+      }
+    ]
+  },
+  {
+    "law_id": 8,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 39,
+        "neutral": 20,
+        "opposition": 41,
+        "consequence-fa": "تمام بودجه به ساخت مرکز درمانی اختصاص یافت. خانواده‌های دارای سالمند و کودکان از آغاز پروژه استقبال کردند، اما ساکنان مناطق دورافتاده از ادامه دشواری رفت‌وآمد ناراضی ماندند.",
+        "consequence": "The entire budget was allocated to building a medical center. Families with elderly members and children welcomed the start of the project, but residents of remote areas remained dissatisfied with the ongoing transportation difficulties."
+      },
+      {
+        "option_index": 1,
+        "support": 74,
+        "neutral": 16,
+        "opposition": 10,
+        "consequence-fa": "بودجه توسعه مسیرهای ارتباطی اختصاص یافت. عملیات بهسازی راه‌ها آغاز شد و رفت‌وآمد میان مناطق مختلف جزیره برای مردم و انتقال کالاها آسان‌تر شد.",
+        "consequence": "The budget was allocated to developing transportation routes. Road improvement work began, making travel between different parts of the island and the transportation of goods easier."
+      },
+      {
+        "option_index": 2,
+        "support": 61,
+        "neutral": 27,
+        "opposition": 12,
+        "consequence-fa": "بودجه میان مرکز درمانی و توسعه حمل‌ونقل تقسیم شد. ساخت مرکز درمانی و بهسازی مسیرها به‌صورت هم‌زمان آغاز شد و هر دو گروه از ساکنان شاهد شروع پروژه موردنظر خود بودند.",
+        "consequence": "The budget was divided between the medical center and transportation development. Construction of the medical center and road improvements began simultaneously, allowing both groups of residents to see their preferred projects get underway."
+      },
+      {
+        "option_index": 3,
+        "support": 23,
+        "neutral": 19,
+        "opposition": 58,
+        "consequence-fa": "اجرای هر دو پروژه به تعویق افتاد. مشکلات رفت‌وآمد و کمبود امکانات درمانی ادامه پیدا کرد و بسیاری از ساکنان از تأخیر در رسیدگی به نیازهای روزمره ناراضی شدند.",
+        "consequence": "Both projects were postponed. Transportation difficulties and the lack of medical facilities continued, and many residents were dissatisfied with the delay in addressing their everyday needs."
+      }
+    ]
+  },
+  {
+    "law_id": 9,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 15,
+        "neutral": 17,
+        "opposition": 68,
+        "consequence-fa": "شنا در ساحل محبوب جزیره ممنوع شد. بسیاری از خانواده‌ها و جوانان از دست دادن محل تفریح موردعلاقه خود ناراضی شدند و تعدادی از ساکنان خواستار بازنگری در قانون شدند.",
+        "consequence": "Swimming at the island's popular beach was banned. Many families and young people were unhappy about losing their favorite recreational spot, and some residents called for the law to be reconsidered."
+      },
+      {
+        "option_index": 1,
+        "support": 49,
+        "neutral": 25,
+        "opposition": 26,
+        "consequence-fa": "شنا در ساحل بدون محدودیت قانونی ادامه پیدا کرد. مردم همچنان برای تفریح به ساحل رفتند و استفاده از آن به روال قبلی ادامه یافت.",
+        "consequence": "Swimming at the beach continued without legal restrictions. People continued visiting the beach for recreation, and its use remained unchanged."
+      },
+      {
+        "option_index": 2,
+        "support": 78,
+        "neutral": 14,
+        "opposition": 8,
+        "consequence-fa": "شنا در ساحل با حضور نیروهای نجات مجاز شد. خانواده‌ها با اطمینان بیشتری از ساحل استفاده کردند و تعدادی از ساکنان برای فعالیت در گروه نجات آموزش دیدند.",
+        "consequence": "Swimming at the beach was permitted when rescue personnel were present. Families used the beach with greater confidence, and some residents received training to join the rescue team."
+      },
+      {
+        "option_index": 3,
+        "support": 73,
+        "neutral": 17,
+        "opposition": 10,
+        "consequence-fa": "ساعات و شرایط مجاز شنا مشخص شد. مردم در زمان‌های تعیین‌شده از ساحل استفاده کردند و تابلوهای هشدار و اطلاع‌رسانی در نقاط مختلف ساحل نصب شد.",
+        "consequence": "Permitted swimming hours and conditions were established. People used the beach during designated times, and warning and information signs were installed at various locations along the shore."
+      }
+    ]
+  },
+  {
+    "law_id": 10,
+    "options": [
+      {
+        "option_index": 0,
+        "support": 76,
+        "neutral": 13,
+        "opposition": 11,
+        "consequence-fa": "اعزام گروه نجات در تمام شرایط اجباری شد. امدادگران برای نجات افراد گرفتار اعزام شدند و بسیاری از ساکنان از اقدام سریع برای کمک به هم‌جزیره‌ای‌های خود حمایت کردند.",
+        "consequence": "Deploying the rescue team became mandatory under all circumstances. Rescuers were sent to save people in danger, and many residents supported taking immediate action to help their fellow islanders."
+      },
+      {
+        "option_index": 1,
+        "support": 69,
+        "neutral": 20,
+        "opposition": 11,
+        "consequence-fa": "تصمیم نهایی درباره اعزام به اعضای گروه نجات سپرده شد. امدادگران شرایط مأموریت را بررسی کردند و مسئولیت تصمیم‌گیری درباره عملیات را بر عهده گرفتند.",
+        "consequence": "The final decision about deployment was left to the rescue team members. Rescuers assessed the mission's conditions and took responsibility for deciding whether the operation should proceed."
+      },
+      {
+        "option_index": 2,
+        "support": 48,
+        "neutral": 31,
+        "opposition": 21,
+        "consequence-fa": "اعزام گروه نجات به وجود حداقل شرایط ایمنی وابسته شد. امدادگران پیش از شروع مأموریت تجهیزات و مسیر دسترسی را بررسی کردند و مردم درباره محدودیت‌های عملیات نجات بحث کردند.",
+        "consequence": "Deployment of the rescue team became conditional on meeting minimum safety requirements. Rescuers checked the equipment and access routes before beginning a mission, and residents discussed the limitations of rescue operations."
+      },
+      {
+        "option_index": 3,
+        "support": 63,
+        "neutral": 24,
+        "opposition": 13,
+        "consequence-fa": "فراخوان عمومی برای تشکیل گروه نجات منتشر شد. تعدادی از ساکنان برای شرکت در عملیات اعلام آمادگی کردند و گروهی از داوطلبان برای آموزش و همکاری با امدادگران ثبت‌نام کردند.",
+        "consequence": "A public call was issued to form a rescue team. Some residents volunteered to take part in operations, and a group of volunteers registered for training and cooperation with the rescuers."
+      }
+    ]
+  }
+]
