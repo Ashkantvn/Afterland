@@ -1,42 +1,8 @@
-// fetch data from json files
-async function fetchEventAndLaws() {
-    try {
-        const response = await fetch('/data/eventsAndLaws.json');
-        if (!response.ok) {
-            throw new Error('Network response was not ok');
-        }
-        return await response.json();
-    } catch (error) {
-        console.error('There has been a problem with your fetch operation:', error);
-        return null;
-    }
-}
-
-async function fetchConsequences() {
-    try {
-        const response = await fetch('/data/consequences.json');
-        if (!response.ok) {
-            throw new Error('Network response was not ok');
-        }
-        return await response.json();
-    } catch (error) {
-        console.error('There has been a problem with your fetch operation:', error);
-        return null;
-    }
-}
-
-async function fetchStatistics() {
-    try {
-        const response = await fetch('/data/statistics.json');
-        if (!response.ok) {
-            throw new Error('Network response was not ok');
-        }
-        return await response.json();
-    } catch (error) {
-        console.error('There has been a problem with your fetch operation:', error);
-        return null;
-    }
-}
+import {
+    fetchEventAndLaws,
+    fetchConsequences,
+    fetchStatistics,
+} from '/assets/js/fetchData.js';
 
 // get data from local storage
 let playerData = {};
@@ -76,9 +42,8 @@ function updateCreditUI() {
 
 function updatePhaseUI() {
     const currentLaw = lawsData[playerData.index];
-    if (!currentLaw) return;
-
-    const phaseText = `Phase ${lawsData.length - 1}`;
+    if (!currentLaw) return;    
+    const phaseText = `Phase ${currentLaw.id}`;
     phaseNumberElement.textContent =
         playerData.index === lawsData.length - 1 ? "Final Phase" : phaseText;
 }
@@ -134,16 +99,7 @@ function showConsequence(contentContainer, optionsContainer, optionIndex) {
 }
 
 function openModal(title) {
-    if (playerData.index >= lawsData.length) {
-        alert("Game Over! You have completed all the phases.");
-        checkGameOver();
-        return;
-    }
-    if (playerData.credits <= 0) {
-        alert("Game Over! You have run out of credits.");
-        checkGameOver();
-        return;
-    }
+    checkGameOver();
 
     modal.classList.add("active");
     modal.querySelector(".modal-title").textContent = title;
