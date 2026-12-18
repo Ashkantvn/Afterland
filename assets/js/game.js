@@ -1,3 +1,4 @@
+
 // fetch data from json files
 async function fetchEventAndLaws(){
     try {
@@ -51,6 +52,20 @@ if (!localStorage.getItem('playerData')) {
 }
 
 
+// game's data
+const lawsData = await fetchEventAndLaws();
+const consequencesData = await fetchConsequences();
+const statisticsData = await fetchStatistics();
+
+function checkGameOver() {
+    if (playerData.index > lawsData.length - 1) {
+        window.location.href = "/pages/en/game-over.html";
+        return true;
+    }
+    return false;
+}
+const isGameOver = checkGameOver();
+
 // dom data
 const phaseNumberElement = document.getElementById('phase-number');
 const creditNumberElement = document.getElementById('credit-number');
@@ -61,11 +76,6 @@ const statisticGroupReportPolygon = document.getElementById("statistic-group-rep
 const publicOpinionPolygon = document.getElementById("public-opinion"); 
 const legislationPolygon = document.getElementById("legislation"); 
 const polygons = [statisticGroupReportPolygon, publicOpinionPolygon, legislationPolygon];
-
-// game's data
-const lawsData = await fetchEventAndLaws();
-const consequencesData = await fetchConsequences();
-const statisticsData = await fetchStatistics();
 
 phaseNumberElement.textContent = lawsData[playerData.index].id;
 creditNumberElement.textContent = playerData.credits;
@@ -82,7 +92,7 @@ function showConsequence(contentContainer,optionsContainer,optionIndex) {
         Support: ${currentConsequence.support}% <br>
         Neutral: ${currentConsequence.neutral}% <br>
         Opposition: ${currentConsequence.opposition}%
-    `;;
+    `;
     const creditChangeParagraph = document.createElement("p");
     const creditChange = currentConsequence.support - currentConsequence.opposition;
     playerData.credits += creditChange;
@@ -91,26 +101,43 @@ function showConsequence(contentContainer,optionsContainer,optionIndex) {
     } else if (playerData.credits > 100) {
         playerData.credits = 100;
     }
-    localStorage.setItem('playerData', JSON.stringify(playerData));
     creditNumberElement.textContent = playerData.credits;
     creditBarElement.style.width = `${playerData.credits}%`;
     creditChangeParagraph.textContent = `Credit Change: ${creditChange}`;
     contentContainer.appendChild(paragraph);
     contentContainer.appendChild(creditChangeParagraph);
     playerData.index += 1;
+    localStorage.setItem('playerData', JSON.stringify(playerData));
     phaseNumberElement.textContent = lawsData[playerData.index].id;
 }
 
 function openModal(title) {
+    
+    if(playerData.index >= lawsData.length) {        
+        alert("Game Over! You have completed all the phases.");
+        return;
+    } 
+    if (playerData.credits <= 0) {
+        alert("Game Over! You have run out of credits.");
+        return;
+    }
     modal.classList.add("active");
     modal.querySelector(".modal-title").textContent = title;
     const contentContainer = modal.querySelector(".modal-content");
     const optionsContainer = modal.querySelector(".modal-options");
     optionsContainer.innerHTML = ""; // Clear previous options
     if (title === "Statistic Group Report") {
+        playerData.credits -= 10;
+        localStorage.setItem('playerData', JSON.stringify(playerData));
+        creditNumberElement.textContent = playerData.credits;
+        creditBarElement.style.width = `${playerData.credits}%`;
         const currentStatistic = statisticsData.department[playerData.index].text;
         contentContainer.textContent = currentStatistic;
     } else if (title === "Public Opinion") {
+        playerData.credits -= 5;
+        localStorage.setItem('playerData', JSON.stringify(playerData));
+        creditNumberElement.textContent = playerData.credits;
+        creditBarElement.style.width = `${playerData.credits}%`;
         const currentPublicOpinion = statisticsData.public_opinion[playerData.index].text;
         contentContainer.textContent = currentPublicOpinion;
     } else if (title === "Legislation") {
@@ -130,6 +157,7 @@ function openModal(title) {
 }
 
 function closeModal() {
+    checkGameOver();
     modal.classList.remove("active");
 }
 
