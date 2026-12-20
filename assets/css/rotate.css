@@ -1,0 +1,33 @@
+.rotate-message {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: #111;
+  color: #fefefe;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px;
+}
+
+.rotate-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.rotate-message h2 {
+  font-size: 22px;
+}
+
+.rotate-message p {
+  line-height: 1.8;
+  color: #ccc;
+}
+
+@media screen and (orientation: portrait) and (max-width: 1024px) {
+  .rotate-message {
+    display: flex;
+  }
+}/*# sourceMappingURL=rotate.css.map */
