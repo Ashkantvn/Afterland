@@ -25,6 +25,8 @@ const publicOpinionPolygon = document.getElementById("public-opinion");
 const legislationPolygon = document.getElementById("legislation");
 const polygons = [statisticGroupReportPolygon, publicOpinionPolygon, legislationPolygon];
 
+const isEnglish = document.documentElement.lang === "en";
+
 // game's data
 const lawsData = await fetchEventAndLaws();
 const consequencesData = await fetchConsequences();
@@ -42,8 +44,13 @@ function updateCreditUI() {
 
 function updatePhaseUI() {
     const currentLaw = lawsData[playerData.index];
-    if (!currentLaw) return;    
-    const phaseText = `Phase ${currentLaw.id}`;
+    if (!currentLaw) return;   
+    let phaseText = "";    
+    if (isEnglish){        
+        phaseText = `Phase ${currentLaw.id}`;
+    } else{
+        phaseText = `فاز ${currentLaw.id}`;
+    }
     phaseNumberElement.textContent =
         playerData.index === lawsData.length - 1 ? "Final Phase" : phaseText;
 }
@@ -55,7 +62,7 @@ function savePlayerData() {
 function checkGameOver() {
     if (!Array.isArray(lawsData)) return true;
     if (playerData.index > lawsData.length - 1 || playerData.credits <= 0) {
-        window.location.href = "/pages/en/game-over.html";
+        window.location.href = isEnglish ? "/pages/en/game-over.html":"/pages/fa/game-over.html";
         return true;
     }
     return false;
@@ -69,24 +76,32 @@ if (!checkGameOver()) {
 function showConsequence(contentContainer, optionsContainer, optionIndex) {
     contentContainer.innerHTML = "";
     optionsContainer.innerHTML = "";
-    modal.querySelector(".modal-title").textContent = "Consequences";
+    modal.querySelector(".modal-title").textContent = isEnglish ? "Consequences" : "عواقب تصمیم";
 
     const currentConsequence = consequencesData[playerData.index].options[optionIndex];
-    contentContainer.textContent = currentConsequence.consequence;
+    contentContainer.textContent = isEnglish ? currentConsequence.consequence : currentConsequence.consequence_fa;
 
     const paragraph = document.createElement("p");
-    paragraph.innerHTML = `
-        Support: ${currentConsequence.support}% <br>
-        Neutral: ${currentConsequence.neutral}% <br>
-        Opposition: ${currentConsequence.opposition}%
-    `;
+    if (isEnglish){
+        paragraph.innerHTML = `
+            Support: ${currentConsequence.support}% <br>
+            Neutral: ${currentConsequence.neutral}% <br>
+            Opposition: ${currentConsequence.opposition}%
+        `;
+    }else{
+        paragraph.innerHTML = `
+            حامیان: ${currentConsequence.support}% <br>
+            بی طرفان: ${currentConsequence.neutral}% <br>
+            مخالفان: ${currentConsequence.opposition}%
+        `;
+    }
 
     const creditChange = currentConsequence.support - currentConsequence.opposition;
     playerData.credits = clampCredits(playerData.credits + creditChange);
     updateCreditUI();
 
     const creditChangeParagraph = document.createElement("p");
-    creditChangeParagraph.textContent = `Credit Change: ${creditChange}`;
+    creditChangeParagraph.textContent =  isEnglish ? `Credit Change: ${creditChange}`: `تغییر اعتبار: ${creditChange}`;
 
     contentContainer.appendChild(paragraph);
     contentContainer.appendChild(creditChangeParagraph);
@@ -98,32 +113,51 @@ function showConsequence(contentContainer, optionsContainer, optionIndex) {
     updatePhaseUI();
 }
 
-function openModal(title) {
+function openModal(title, title_fa) {
     checkGameOver();
 
     modal.classList.add("active");
-    modal.querySelector(".modal-title").textContent = title;
+    modal.querySelector(".modal-title").textContent = isEnglish ? title: title_fa;
+
     const contentContainer = modal.querySelector(".modal-content");
     const optionsContainer = modal.querySelector(".modal-options");
+
     optionsContainer.innerHTML = "";
 
     if (title === "Statistic Group Report") {
         playerData.credits = clampCredits(playerData.credits - 10);
         savePlayerData();
         updateCreditUI();
-        contentContainer.textContent = statisticsData.department[playerData.index].text;
+
+        contentContainer.textContent = isEnglish
+            ? statisticsData.department[playerData.index].text
+            : statisticsData.department[playerData.index].text_fa;
+
     } else if (title === "Public Opinion") {
         playerData.credits = clampCredits(playerData.credits - 5);
         savePlayerData();
         updateCreditUI();
-        contentContainer.textContent = statisticsData.public_opinion[playerData.index].text;
+
+        contentContainer.textContent = isEnglish
+            ? statisticsData.public_opinion[playerData.index].text
+            : statisticsData.public_opinion[playerData.index].text_fa;
+
     } else if (title === "Legislation") {
         const currentLaw = lawsData[playerData.index];
-        contentContainer.textContent = currentLaw.text;
+
+        contentContainer.textContent = isEnglish
+            ? currentLaw.text
+            : currentLaw.text_fa;
+
         currentLaw.options.forEach((option, optionIndex) => {
             const optionButton = document.createElement("button");
-            optionButton.textContent = option;
+
+            optionButton.textContent = isEnglish
+                ? option
+                : currentLaw.options_fa[optionIndex];
+
             optionsContainer.appendChild(optionButton);
+
             optionButton.addEventListener("click", () => {
                 showConsequence(contentContainer, optionsContainer, optionIndex);
             });
@@ -141,7 +175,11 @@ closeButton.addEventListener("click", closeModal);
 for (const polygon of polygons) {
     if (!polygon) continue;
     polygon.addEventListener("click", () => {
-        const title = polygon.id.replaceAll("-", " ").replace(/\b\w/g, char => char.toUpperCase());
-        openModal(title);
+        let title = polygon.id.replaceAll("-", " ").replace(/\b\w/g, char => char.toUpperCase());
+        let title_fa = ""
+        if (!isEnglish){
+            title_fa = polygon.querySelector("title").textContent;           
+        }
+        openModal(title,title_fa);
     });
 }
