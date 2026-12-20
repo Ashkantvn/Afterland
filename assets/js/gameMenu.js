@@ -1,6 +1,6 @@
 import {
     fetchEventAndLaws,
-} from 'assets/js/fetchData.js';
+} from './fetchData.js';
 
 
 const lawsData = await fetchEventAndLaws();
