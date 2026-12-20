@@ -2,7 +2,7 @@ import {
     fetchEventAndLaws,
     fetchConsequences,
     fetchStatistics,
-} from '/assets/js/fetchData.js';
+} from 'assets/js/fetchData.js';
 
 // get data from local storage
 let playerData = {};
