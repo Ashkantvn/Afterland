@@ -2,7 +2,7 @@ import {
     fetchEventAndLaws,
     fetchConsequences,
     fetchStatistics,
-} from './fetchData';
+} from './fetchData.js';
 
 // get data from local storage
 let playerData = {};
@@ -62,7 +62,7 @@ function savePlayerData() {
 function checkGameOver() {
     if (!Array.isArray(lawsData)) return true;
     if (playerData.index > lawsData.length - 1 || playerData.credits <= 0) {
-        window.location.href = isEnglish ? "/pages/en/game-over.html":"/pages/fa/game-over.html";
+        window.location.href = "./game-over.html";
         return true;
     }
     return false;
