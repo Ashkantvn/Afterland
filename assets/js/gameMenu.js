@@ -15,7 +15,7 @@ if (rawPlayerData && Array.isArray(lawsData)) {
         const divContainer = document.getElementById("buttons-box");
         const resumeGameButton = document.createElement("a");
 
-        resumeGameButton.href = `/pages/${language}/game.html`;
+        resumeGameButton.href = `./game.html`;
 
         if (language === "fa") {
             resumeGameButton.textContent = "ادامه بازی";

@@ -1,7 +1,7 @@
 // fetch data from json files
 export async function fetchEventAndLaws() {
     try {
-        const response = await fetch('data/eventsAndLaws.json');
+        const response = await fetch('../data/eventsAndLaws.json', import.meta.url);
         if (!response.ok) {
             throw new Error('Network response was not ok');
         }
@@ -14,7 +14,7 @@ export async function fetchEventAndLaws() {
 
 export async function fetchConsequences() {
     try {
-        const response = await fetch('data/consequences.json');
+        const response = await fetch('../data/consequences.json', import.meta.url);
         if (!response.ok) {
             throw new Error('Network response was not ok');
         }
@@ -27,7 +27,7 @@ export async function fetchConsequences() {
 
 export async function fetchStatistics() {
     try {
-        const response = await fetch('data/statistics.json');
+        const response = await fetch('../data/statistics.json', import.meta.url);
         if (!response.ok) {
             throw new Error('Network response was not ok');
         }
