@@ -111,7 +111,9 @@ h1 {
 }
 @media screen and (orientation: landscape) and (max-height: 550px) {
   .modal {
-    width: 100%;
+    width: 80vw;
+    height: 80vh;
+    overflow: scroll;
   }
 }
 

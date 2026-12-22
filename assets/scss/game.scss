@@ -135,7 +135,9 @@ h1{
     transform: translateY(20px);
     transition: 0.3s ease;
     @media screen and (orientation: landscape) and (max-height: 550px) {
-        width: 100%;
+        width: 80vw;
+        height: 80vh;
+        overflow: scroll;
     }
 }
 
