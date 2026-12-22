@@ -7,7 +7,7 @@ h1 {
   position: fixed;
   inset: 0;
   width: 100%;
-  height: 100%;
+  height: 100svh;
   pointer-events: none;
 }
 
@@ -108,6 +108,11 @@ h1 {
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
   transform: translateY(20px);
   transition: 0.3s ease;
+}
+@media screen and (orientation: landscape) and (max-height: 550px) {
+  .modal {
+    width: 100%;
+  }
 }
 
 .modal-overlay.active .modal {
