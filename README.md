@@ -1,4 +1,4 @@
-English | [Farsi](README.fa.md)
+English | [  Persian](README.fa.md)
 # Afterland
 ## Project Overview
 This game is designed as a university project and an interactive educational tool. Its primary goal is to introduce players to the challenges, conflicts of interest, and resource management involved in social decision-making.
@@ -32,7 +32,7 @@ The project will be developed exclusively as a client-side web application, acce
 
 The interface will be fully responsive, utilizing CSS Flexbox and Grid to ensure a consistent and user-friendly experience across different screen sizes.
 
-The application will support both Left-to-Right (LTR) and Right-to-Left (RTL) layouts to accommodate English and Farsi languages.
+The application will support both Left-to-Right (LTR) and Right-to-Left (RTL) layouts to accommodate English and   Persian languages.
 
 ### Platform Scope
 
@@ -45,7 +45,7 @@ All game logic, interactions, and data processing will be handled directly withi
 ### Website Languages
 
 - English
-- Farsi (Persian)
+-   Persian ( Persian)
 
 ### Programming & Markup Languages
 
@@ -75,4 +75,4 @@ All game logic, interactions, and data processing will be handled directly withi
 
 - **Responsive Design:** The interface will adapt to different screen sizes and device types to provide a consistent user experience.
 
-- **Bilingual Interface:** The application will support English and Farsi, including appropriate LTR and RTL layouts for each language.
+- **Bilingual Interface:** The application will support English and   Persian, including appropriate LTR and RTL layouts for each language.
